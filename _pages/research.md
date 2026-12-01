@@ -133,7 +133,7 @@ Shuaishuai Li, Weiran Liu, Liqiang Peng, Cong Zhang, Xinwei Gao, Aiping Liang, L
 Talks
 ======
 
-- **Breaking the Curse of Dimensionality: Fuzzy PSI without $O((\log\delta)^d)$ Overhead.** <br>
+- **Breaking the Curse of Dimensionality: Fuzzy PSI without O((log δ)^d) Overhead.** <br>
 2026.11.16: ACM CCS 2026, The Hague, The Netherlands.
   
 - **A Simple Introduction to Secure Multi-Party Computation.** <br>
@@ -179,7 +179,7 @@ Service
 ======
 
 - External Reviewer: Inscrypt (2019,2022,2024,2026), Asiacrypt (2020,2021,2023,2026), ESORICS (2021,2022), PKC 2022, ACM CCS 2022, ICICS 2023, NDSS 2025, IEEE TIFS 2025, CRYPTO 2026. FC 2027.
-- Journal Reviewer: The Computer Journal (2025), IEEE Transactions on Computers (2025), IEEE TIFS (2025,2026).
+- Journal Reviewer: The Computer Journal (2025), IEEE Transactions on Computers (2025), IEEE TIFS (2025,2026), Cryptographic Theory and Practice (2026). 
 - Program Committee: ACM CCS 2026, NDSS 2027.
   
   
