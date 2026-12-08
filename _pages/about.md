@@ -55,6 +55,7 @@ You can find my CV here: [My CV](../files/EnglishCV.pdf). If you are interested 
 
 <div class="news-container" markdown="1">
 
+- 2026.12: I have been invited to be a PC member for [USENIX Security 2027](https://www.usenix.org/conference/usenixsecurity27)！✔️
 - 2026.11：Paper on Fuzzy PSI was accepted to PKC! ✔️ 
 - 2026.10：All seven submissions were early rejected by USENIX Security! ✘ One submission was early rejected by PKC! ✘
 - 2026.09：Following the completion of my postdoctoral fellowship, I have joined the State Key Laboratory of Cryptography and Digital Economy Security, Beijing Tsinghua Institute for Frontier Interdisciplinary Innovation！✔️ Two submissions were desk rejected by NDSS! ✘
